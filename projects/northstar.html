@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11130f">
+    <meta name="description" content="Northstar — a calm, clear business dashboard concept.">
+    <title>Northstar — Business overview</title>
+    <link rel="stylesheet" href="projects.css">
+    <script src="projects.js" defer></script>
+  </head>
+  <body class="northstar-page">
+    <header class="demo-header">
+      <a class="demo-brand northstar-brand" href="northstar.html" aria-label="Northstar home"><span class="brand-mark">N</span> northstar<span class="brand-period">.</span></a>
+      <div class="demo-header-right"><span class="demo-status"><i></i> ALL SYSTEMS NORMAL</span><a class="back-link" href="../index.html#work">← PORTFOLIO</a></div>
+    </header>
+
+    <main class="northstar-main">
+      <aside class="northstar-sidebar" aria-label="Dashboard navigation">
+        <a class="sidebar-link is-active" href="#overview" aria-current="page"><span>◫</span> Overview</a>
+        <a class="sidebar-link" href="#activity"><span>↗</span> Activity</a>
+        <a class="sidebar-link" href="#tasks"><span>✓</span> Your tasks</a>
+        <div class="sidebar-bottom"><span class="avatar">SG</span><span><b>Sagun’s workspace</b><small>Free plan</small></span><span class="sidebar-more">···</span></div>
+      </aside>
+
+      <section class="northstar-content" id="overview">
+        <div class="dashboard-heading">
+          <div><p class="demo-kicker">MONDAY, OCTOBER 27, 2025</p><h1><span id="greeting">Good morning</span>, Sagun <span>✳</span></h1><p class="dashboard-subtitle">Here’s what’s happening with your business.</p></div>
+          <label class="period-control">PERIOD
+            <select id="period-select" aria-label="Choose dashboard period">
+              <option value="week">This week</option><option value="month" selected>This month</option><option value="year">This year</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="metric-grid" aria-live="polite">
+          <article class="metric-card"><div class="metric-top"><span>TOTAL REVENUE</span><span class="metric-icon">↗</span></div><strong id="revenue-value">Rs. 84,290</strong><p><span id="revenue-change" class="positive">↗ 12.8%</span> <span>vs. last period</span></p></article>
+          <article class="metric-card"><div class="metric-top"><span>NEW CUSTOMERS</span><span class="metric-icon">＋</span></div><strong id="customers-value">248</strong><p><span id="customers-change" class="positive">↗ 8.2%</span> <span>vs. last period</span></p></article>
+          <article class="metric-card"><div class="metric-top"><span>CONVERSION RATE</span><span class="metric-icon">◎</span></div><strong id="conversion-value">4.86%</strong><p><span id="conversion-change" class="positive">↗ 1.4%</span> <span>vs. last period</span></p></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="dashboard-panel revenue-panel" id="activity" aria-labelledby="revenue-title">
+            <div class="panel-heading"><div><p class="demo-kicker">THE BIG PICTURE</p><h2 id="revenue-title">Revenue overview</h2></div><span class="more-button" aria-hidden="true">···</span></div>
+            <div class="chart-summary"><strong id="chart-total">Rs. 84,290</strong><span id="chart-change" class="positive">↗ 12.8%</span></div>
+            <div class="chart-area" role="img" aria-label="Revenue trend chart">
+              <div class="chart-y-labels"><span>Rs. 30k</span><span>Rs. 20k</span><span>Rs. 10k</span><span>Rs. 0</span></div>
+              <div class="chart-bars" id="chart-bars">
+                <i style="--bar-height:35%"></i><i style="--bar-height:48%"></i><i style="--bar-height:42%"></i><i style="--bar-height:63%"></i><i style="--bar-height:55%"></i><i style="--bar-height:77%"></i><i style="--bar-height:68%"></i><i style="--bar-height:91%"></i><i style="--bar-height:74%"></i><i style="--bar-height:100%"></i><i style="--bar-height:84%"></i><i style="--bar-height:94%"></i>
+              </div>
+            </div>
+            <div class="chart-x-labels"><span>OCT 01</span><span>OCT 08</span><span>OCT 15</span><span>OCT 22</span><span>OCT 27</span></div>
+            <div class="chart-legend"><i></i> REVENUE <span><i></i> PREVIOUS PERIOD</span></div>
+          </section>
+
+          <section class="dashboard-panel tasks-panel" id="tasks" aria-labelledby="tasks-title">
+            <div class="panel-heading"><div><p class="demo-kicker">A LITTLE PROGRESS</p><h2 id="tasks-title">Your tasks</h2></div><span class="task-count" id="task-count">2 OF 4</span></div>
+            <div class="task-list">
+              <label class="task-item is-done"><input type="checkbox" checked><span class="task-check"></span><span>Review monthly report<small>BUSINESS · TODAY</small></span></label>
+              <label class="task-item"><input type="checkbox"><span class="task-check"></span><span>Send proposal to Mira<small>CLIENTS · TODAY</small></span></label>
+              <label class="task-item is-done"><input type="checkbox" checked><span class="task-check"></span><span>Update your storefront<small>WEBSITE · OCT 26</small></span></label>
+              <label class="task-item"><input type="checkbox"><span class="task-check"></span><span>Plan next week’s content<small>MARKETING · OCT 29</small></span></label>
+            </div>
+            <div class="task-progress"><span id="task-progress-bar"></span></div>
+            <p class="task-footnote"><span id="task-progress-text">You’re halfway there.</span><span>✳</span></p>
+          </section>
+        </div>
+        <p class="demo-footer-note">NORTHSTAR IS A CONCEPT DEMO · SAMPLE BUSINESS DATA</p>
+      </section>
+    </main>
+  </body>
+</html>
