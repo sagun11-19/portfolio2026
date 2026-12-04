@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>24:15 </title>
+  <style>
+    body {
+      font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+      background: #111;
+      color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* ロゴ */
+    .logo {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .logo-title {
+      font-size: 2rem;
+      letter-spacing: 0.2em;
+      font-weight: 700;
+    }
+
+    .logo-sub {
+      font-size: 0.9rem;
+      color: #ccc;
+      margin-top: 8px;
+    }
+
+    /* セクション */
+    h2 {
+      margin-top: 40px;
+      margin-bottom: 16px;
+      font-size: 1.4rem;
+      border-bottom: 1px solid #444;
+      padding-bottom: 6px;
+    }
+    .menu-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); /* 210–230px → 200px */
+  gap: 16px;
+
+    }
+
+    .item {
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 16px;
+      background: #181818;
+      box-sizing: border-box;
+    }
+    .item-img {
+  width: 100%;
+  aspect-ratio: 4 / 3; 
+  object-fit: cover;   
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: block;
+    }
+
+    .item-title {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .item-price {
+      font-size: 0.95rem;
+      color: #ffcc66;
+      margin-bottom: 8px;
+    }
+
+    .item-desc {
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    /* 店舗情報 */
+    .info {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+
+    a {
+      color: #ffcc66;
+      text-decoration: none;
+    }
+    .location-img {
+  width: 80%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.location-desc {
+  font-size: 0.9rem;
+  color: #ccc;
+  line-height: 1.7;
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- ロゴ -->
+    <header class="logo">
+      <div class="logo-title">24:15</div>
+      <div class="logo-sub">夜のひとくち、少し大人の時間。</div>
+      <img src="image/Copilot_20260617_132838.png" class="logo-img">
+<div class="logo-sub">夜のひとくち、少し大人の時間。</div>
+
+    </header>
+
+    <!-- フルーツ -->
+    <section>
+      <h2>フルーツメニュー</h2>
+      <div class="menu-list">
+
+        <div class="item">
+          <img src="image/e31937d5d2c3dde63694b05ca61157f2.jpg" class="item-img">
+          <div class="item-title">フルーツ350</div>
+          <div class="item-price">350円</div>
+          <p class="item-desc"><br>
+            旬のフルーツを少しずつ楽しめます。
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="image/88.jpg" class="item-img">
+          <div class="item-title">ブルーベリーパフェ</div>
+          <div class="item-price">450円</div>
+          <p class="item-desc">
+            写真<br>
+            このメニューのおすすめです。
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- スイーツ -->
+    <section>
+      <h2>夜のスイーツ</h2>
+      <div class="menu-list">
+
+        <div class="item">
+          <img src="image/images.jpg" class="item-img">
+          <div class="item-title">キャラメルスイーツ</div>
+          <div class="item-price">400円</div>
+          <p class="item-desc">
+            キャラメルのほろ苦さが、<br>
+            大人の夜を演出します。
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="image/images (1).jpg" class="item-img">
+          <div class="item-title">まちゃ（抹茶）スイーツ</div>
+          <div class="item-price">400円</div>
+          <p class="item-desc">
+            抹茶のほろ苦さが、<br>
+            大人の夜を演出します。
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="image/shopping.webp" class="item-img">
+          <div class="item-title">マンゴー400</div>
+          <div class="item-price">400円</div>
+          <p class="item-desc">
+            写真<br>
+            このメニューのおすすめです。
+          </p>
+        </div>
+
+      </div>
+    </section>
+    <section class="location">
+  <h2>営業場所</h2>
+  <img src="image/city-map-featuring-location-markers-260nw-2479728191.webp" class="location-img" alt="24:15 キッチンカーの場所">
+  <p class="location-desc">
+    ※日によって場所が変わります。<br>
+    最新の出店情報は Instagram にてお知らせしています。
+  </p>
+</section>
+
+    <!-- 店舗情報 -->
+    <section class="info">
+      <strong>電話番号：</strong>080-0000-0000<br><br>
+
+      <strong>営業時間：</strong><br>
+      朝9時～夜8時まで<br>
+      夜の17時～夜11時まで<br><br>
+
+      <strong>Instagram：</strong> 24:15cafe.."
+    </section>
+
+  </div>
+</body>
+</html>
